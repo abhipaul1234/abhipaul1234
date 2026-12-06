@@ -42,7 +42,7 @@ My interests span full-stack development, web technologies, and application secu
       <h3>01. Multitype</h3>
       <a href="https://multitype.vercel.app">
         <img src="./assets/project-previews/multitype.png"
-             width="260" alt="Multitype preview">
+             width="360" alt="Multitype preview">
       </a>
       <p>A real-time competitive typing game with solo practice, multiplayer duels and team battles.</p>
       <p>
@@ -56,12 +56,10 @@ My interests span full-stack development, web technologies, and application secu
       <h3>02. UniGrid</h3>
       <a href="https://unigrid.vercel.app/">
         <img src="./assets/project-previews/unigrid.png"
-             width="260" alt="UniGrid preview">
+             width="360" alt="UniGrid preview">
       </a>
       <p>An academic management platform designed to bring educational records together in one place.</p>
-      <p>
-        <a href="https://unigrid.vercel.app/">Live Demo</a>
-      </p>
+      <p><a href="https://unigrid.vercel.app/">Live Demo</a></p>
       <sub>Academic Management · Web Application</sub>
     </td>
   </tr>
@@ -71,7 +69,7 @@ My interests span full-stack development, web technologies, and application secu
       <h3>03. Quizzy</h3>
       <a href="https://quizzy20.vercel.app/">
         <img src="./assets/project-previews/quizzy.png"
-             width="260" alt="Quizzy preview">
+             width="360" alt="Quizzy preview">
       </a>
       <p>An interactive quiz application.</p>
       <p>
@@ -83,14 +81,14 @@ My interests span full-stack development, web technologies, and application secu
 
     <td width="50%" valign="top">
       <h3>04. Lumina</h3>
-     <a href="https://lumina-academic.vercel.app/">
+      <a href="https://lumina-academic.vercel.app/">
         <img src="./assets/project-previews/lumina.png"
-             width="260" alt="Lumina preview">
+             width="360" alt="Lumina preview">
       </a>
       <p>An academic performance pattern detector connecting study habits, sleep, stress and academic results.</p>
       <p>
-          <a href="https://lumina-academic.vercel.app/">Live Demo</a> ·
-          <a href="https://github.com/abhipaul1234/Lumina-Academic">Source Code</a>
+        <a href="https://lumina-academic.vercel.app/">Live Demo</a> ·
+        <a href="https://github.com/abhipaul1234/Lumina-Academic">Source Code</a>
       </p>
       <sub>Flask · PostgreSQL · Google Gemini</sub>
     </td>
@@ -101,12 +99,10 @@ My interests span full-stack development, web technologies, and application secu
       <h3>05. Portfolio</h3>
       <a href="https://abhinabapaul.vercel.app/">
         <img src="./assets/project-previews/portfolio.png"
-             width="260" alt="Portfolio website preview">
+             width="360" alt="Portfolio preview">
       </a>
       <p>My personal portfolio showcasing projects, technologies and development work.</p>
-      <p>
-        <a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a>
-      </p>
+      <p><a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a></p>
       <sub>Next.js · Web Development</sub>
     </td>
   </tr>
