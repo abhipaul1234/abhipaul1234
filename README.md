@@ -12,7 +12,7 @@
 
 <p align="center">
   <img
-    src="./assets/project-previews/finalgit.png"
+    src="./assets/project-previews/finalgit1.png"
     width="100%"
     alt="My blue-themed developer workspace"
   />
