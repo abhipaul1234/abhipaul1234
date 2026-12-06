@@ -104,13 +104,7 @@ My interests span full-stack development, web technologies, and application secu
   </a>
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=abhipaul1234&bg_color=0D1117&color=E6EDF3&line=00E5FF&point=FF4FD8&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub contribution activity graph"
-  />
-</p>
+<h3 align="center">Contribution activity</h3>
 
 <p align="center">
   <picture>
