@@ -36,76 +36,60 @@ My interests span full-stack development, web technologies, and application secu
 
 ## Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01. Multitype</h3>
-      <a href="https://multitype.vercel.app">
-        <img src="./assets/project-previews/multitype.png"
-             width="360" alt="Multitype preview">
-      </a>
-      <p>A real-time competitive typing game with solo practice, multiplayer duels and team battles.</p>
-      <p>
-        <a href="https://multitype.vercel.app">Live Demo</a> ·
-        <a href="https://github.com/abhipaul1234/multitype">Source Code</a>
-      </p>
-      <sub>Next.js · TypeScript · Supabase · Realtime</sub>
-    </td>
-
-    <td width="50%" valign="top">
-      <h3>02. UniGrid</h3>
-      <a href="https://unigrid.vercel.app/">
-        <img src="./assets/project-previews/unigrid.png"
-             width="360" alt="UniGrid preview">
-      </a>
-      <p>An academic management platform designed to bring educational records together in one place.</p>
-      <p><a href="https://unigrid.vercel.app/">Live Demo</a></p>
-      <sub>Academic Management · Web Application</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03. Quizzy</h3>
-      <a href="https://quizzy20.vercel.app/">
-        <img src="./assets/project-previews/quizzy.png"
-             width="360" alt="Quizzy preview">
-      </a>
-      <p>An interactive quiz application.</p>
-      <p>
-        <a href="https://quizzy20.vercel.app/">Live Demo</a> ·
-        <a href="https://github.com/abhipaul1234/quizzy2.0">Source Code</a>
-      </p>
-      <sub>JavaScript · Web Development</sub>
-    </td>
-
-    <td width="50%" valign="top">
-      <h3>04. Lumina</h3>
-      <a href="https://lumina-academic.vercel.app/">
-        <img src="./assets/project-previews/lumina.png"
-             width="360" alt="Lumina preview">
-      </a>
-      <p>An academic performance pattern detector connecting study habits, sleep, stress and academic results.</p>
-      <p>
-        <a href="https://lumina-academic.vercel.app/">Live Demo</a> ·
-        <a href="https://github.com/abhipaul1234/Lumina-Academic">Source Code</a>
-      </p>
-      <sub>Flask · PostgreSQL · Google Gemini</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>05. Portfolio</h3>
-      <a href="https://abhinabapaul.vercel.app/">
-        <img src="./assets/project-previews/portfolio.png"
-             width="360" alt="Portfolio preview">
-      </a>
-      <p>My personal portfolio showcasing projects, technologies and development work.</p>
-      <p><a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a></p>
-      <sub>Next.js · Web Development</sub>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>01. Multitype</h3>
+<a href="https://multitype.vercel.app">
+<img src="./assets/project-previews/multitype.png" width="100%" alt="Multitype preview">
+</a>
+<p>A real-time competitive typing game with solo practice, multiplayer duels and team battles.</p>
+<p><a href="https://multitype.vercel.app">Live Demo</a> · <a href="https://github.com/abhipaul1234/multitype">Source Code</a></p>
+<sub>Next.js · TypeScript · Supabase · Realtime</sub>
+</td>
+<td width="50%" valign="top">
+<h3>02. UniGrid</h3>
+<a href="https://unigrid.vercel.app/">
+<img src="./assets/project-previews/unigrid.png" width="100%" alt="UniGrid preview">
+</a>
+<p>An academic management platform designed to bring educational records together in one place.</p>
+<p><a href="https://unigrid.vercel.app/">Live Demo</a></p>
+<sub>Academic Management · Web Application</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>03. Quizzy</h3>
+<a href="https://quizzy20.vercel.app/">
+<img src="./assets/project-previews/quizzy.png" width="100%" alt="Quizzy preview">
+</a>
+<p>An interactive quiz application.</p>
+<p><a href="https://quizzy20.vercel.app/">Live Demo</a> · <a href="https://github.com/abhipaul1234/quizzy2.0">Source Code</a></p>
+<sub>JavaScript · Web Development</sub>
+</td>
+<td width="50%" valign="top">
+<h3>04. Lumina</h3>
+<a href="https://lumina-academic.vercel.app/">
+<img src="./assets/project-previews/lumina.png" width="100%" alt="Lumina preview">
+</a>
+<p>An academic performance pattern detector connecting study habits, sleep, stress and academic results.</p>
+<p><a href="https://lumina-academic.vercel.app/">Live Demo</a> · <a href="https://github.com/abhipaul1234/Lumina-Academic">Source Code</a></p>
+<sub>Flask · PostgreSQL · Google Gemini</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>05. Portfolio</h3>
+<a href="https://abhinabapaul.vercel.app/">
+<img src="./assets/project-previews/portfolio.png" width="100%" alt="Portfolio preview">
+</a>
+<p>My personal portfolio showcasing projects, technologies and development work.</p>
+<p><a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a></p>
+<sub>Next.js · Web Development</sub>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## GitHub activity
