@@ -78,8 +78,8 @@ My interests sit at the intersection of **software development**, **web technolo
       <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/abhipaul1234/portfolio">Portfolio</a></h3>
-      <p>A repository for my portfolio work.</p>
+      <h3><a href="https://abhinabapaul.vercel.app/">Portfolio Website</a></h3>
+<p>Explore my projects, technical skills, and work.</p>
       <img src="https://img.shields.io/badge/Type-Portfolio-8B5CF6?style=flat-square" alt="Portfolio" />
     </td>
   </tr>
