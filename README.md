@@ -8,6 +8,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&repeat=true&width=780&height=48&lines=Computer+Science+%26+Engineering+at+VIT;Building+useful+web+experiences;Exploring+application+security;Learning+by+shipping+real+projects" alt="Animated introduction" />
 </p>
 
+<h2 align="center">Hello from my dev corner 👋</h2>
+
+<p align="center">
+  <img
+    src="./assets/project-previews/finalgit.png"
+    width="100%"
+    alt="My blue-themed developer workspace"
+  />
+</p>
+
 <p align="center">
   <a href="https://abhinabapaul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-7C3AED?style=for-the-badge" alt="Visit portfolio website" /></a>
   <a href="https://github.com/abhipaul1234"><img src="https://img.shields.io/badge/GITHUB-Explore%20repositories-161B22?style=for-the-badge&logo=github" alt="Explore GitHub repositories" /></a>
