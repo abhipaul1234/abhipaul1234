@@ -32,8 +32,6 @@ My interests span full-stack development, web technologies, and application secu
   <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,react,nextjs,nodejs,express,html,css,tailwind,supabase,postgres,mysql,git,github,linux&perline=9" alt="Programming languages and tools" />
 </p>
 
-
-
 ## Selected Projects
 
 <table width="100%">
@@ -87,38 +85,69 @@ My interests span full-stack development, web technologies, and application secu
 <p><a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a></p>
 <sub>Next.js · Web Development</sub>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="middle" align="center">
+<img src="./assets/project-previews/cooking-animation.gif" width="100%" alt="Cooking animation">
 </td>
 </tr>
 </table>
 
+
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhipaul1234&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4FD8&text_color=E6EDF3&icon_color=00E5FF" alt="GitHub contribution and repository statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhipaul1234&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6EDF3" alt="Most-used programming languages" />
+  <a href="https://github.com/abhipaul1234?tab=repositories">
+    <strong>Explore all repositories</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/abhipaul1234?tab=stars">
+    Explore starred projects
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhipaul1234&bg_color=0D1117&color=E6EDF3&line=00E5FF&point=FF4FD8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=abhipaul1234&bg_color=0D1117&color=E6EDF3&line=00E5FF&point=FF4FD8&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph snake" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/abhipaul1234/abhipaul1234/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="Animated contribution graph snake"
+    />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://abhinabapaul.vercel.app/"><strong>Explore my portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/abhinabapaul1234/">Connect on LinkedIn</a>
+  <a href="https://abhinabapaul.vercel.app/">
+    <strong>Explore my portfolio</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/abhinabapaul1234/">
+    Connect on LinkedIn
+  </a>
 </p>
 
-<p align="center"><sub>Learn continuously. Build thoughtfully. Let the work speak.</sub></p>
+<p align="center">
+  <sub>Learn continuously. Build thoughtfully. Let the work speak.</sub>
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,25:7C3AED,50:FF4FD8,75:FF8A00,100:00E5FF&height=100&section=footer&animation=twinkling" width="100%" alt="Animated multicolour footer" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,25:7C3AED,50:FF4FD8,75:FF8A00,100:00E5FF&height=100&section=footer&animation=twinkling"
+    width="100%"
+    alt="Animated multicolour footer"
+  />
 </p>
