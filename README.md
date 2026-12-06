@@ -32,19 +32,21 @@ My interests span full-stack development, web technologies, and application secu
   <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,react,nextjs,nodejs,express,html,css,tailwind,supabase,postgres,mysql,git,github,linux&perline=9" alt="Programming languages and tools" />
 </p>
 
+
+
 ## Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01. Multitype</h3>
-      <a href="https://multitype-tau.vercel.app">
+      <a href="https://multitype.vercel.app">
         <img src="./assets/project-previews/multitype.png"
-             width="100%" alt="Multitype project preview">
+             width="260" alt="Multitype preview">
       </a>
       <p>A real-time competitive typing game with solo practice, multiplayer duels and team battles.</p>
       <p>
-        <a href="https://multitype-tau.vercel.app">Live Demo</a> ·
+        <a href="https://multitype.vercel.app">Live Demo</a> ·
         <a href="https://github.com/abhipaul1234/multitype">Source Code</a>
       </p>
       <sub>Next.js · TypeScript · Supabase · Realtime</sub>
@@ -54,7 +56,7 @@ My interests span full-stack development, web technologies, and application secu
       <h3>02. UniGrid</h3>
       <a href="https://unigrid.vercel.app/">
         <img src="./assets/project-previews/unigrid.png"
-             width="100%" alt="UniGrid project preview">
+             width="260" alt="UniGrid preview">
       </a>
       <p>An academic management platform designed to bring educational records together in one place.</p>
       <p>
@@ -67,40 +69,41 @@ My interests span full-stack development, web technologies, and application secu
   <tr>
     <td width="50%" valign="top">
       <h3>03. Quizzy</h3>
-      <a href="YOUR_QUIZZY_LIVE_URL">
+      <a href="https://quizzy20.vercel.app/">
         <img src="./assets/project-previews/quizzy.png"
-             width="100%" alt="Quizzy project preview">
+             width="260" alt="Quizzy preview">
       </a>
       <p>An interactive quiz application.</p>
       <p>
-        <a href="YOUR_QUIZZY_LIVE_URL">Live Demo</a> ·
+        <a href="https://quizzy20.vercel.app/">Live Demo</a> ·
         <a href="https://github.com/abhipaul1234/quizzy2.0">Source Code</a>
       </p>
       <sub>JavaScript · Web Development</sub>
     </td>
 
     <td width="50%" valign="top">
-      <h3>04. Intellipattern</h3>
-      <a href="YOUR_INTELLIPATTERN_LIVE_URL">
-        <img src="./assets/project-previews/intellipattern.png"
-             width="100%" alt="Intellipattern project preview">
+      <h3>04. Lumina</h3>
+     <a href="https://lumina-academic.vercel.app/">
+        <img src="./assets/project-previews/lumina.png"
+             width="260" alt="Lumina preview">
       </a>
-      <p>An interactive software project.</p>
+      <p>An academic performance pattern detector connecting study habits, sleep, stress and academic results.</p>
       <p>
-        <a href="YOUR_INTELLIPATTERN_LIVE_URL">Live Demo</a>
+          <a href="https://lumina-academic.vercel.app/">Live Demo</a> ·
+          <a href="https://github.com/abhipaul1234/Lumina-Academic">Source Code</a>
       </p>
-      <sub>Software Development</sub>
+      <sub>Flask · PostgreSQL · Google Gemini</sub>
     </td>
   </tr>
 
   <tr>
     <td colspan="2" valign="top">
-      <h3>05. Personal Portfolio</h3>
+      <h3>05. Portfolio</h3>
       <a href="https://abhinabapaul.vercel.app/">
         <img src="./assets/project-previews/portfolio.png"
-             width="100%" alt="Personal portfolio website preview">
+             width="260" alt="Portfolio website preview">
       </a>
-      <p>My personal developer portfolio showcasing projects, technologies and development work.</p>
+      <p>My personal portfolio showcasing projects, technologies and development work.</p>
       <p>
         <a href="https://abhinabapaul.vercel.app/">Visit Portfolio</a>
       </p>
